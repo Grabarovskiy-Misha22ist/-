@@ -31,15 +31,6 @@ print("Більше:", a > b)
 print("Менше:", a < b)
 print("Рівні:", a == b)
 
-# Логічні оператори
-print(True and False)
-print(True or False)
-print(not True)
-
-# Оператори присвоєння
-a += 5
-print("Нове значення a:", a)
-
 # Оператори належності
 numbers = [1, 2, 3]
 print(2 in numbers)
